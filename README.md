@@ -35,12 +35,12 @@ Download/open the self-contained [NVIDIA HTML demo](docs/demo-nvidia.html) or [A
 
 This is a normal source repository. Use **Code → Clone** to clone it, browse individual files, fork it and submit pull requests. Source is not published as a custom ZIP bundle.
 
-Standalone Windows x64 downloads will be attached directly to the **v0.1 release** after review:
+Clone the [GitHub repository](https://github.com/lollociko/gpu-inspector-tpc-future-unlock) or download a standalone Windows x64 executable from the [v0.1 release](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/tag/v0.1).
 
 | Edition | Direct application file | Use |
 |---|---|---|
-| Console | `gpu-inspector.exe` | PowerShell commands, JSON, optional current-user install |
-| Desktop | `GPU-Inspector-Desktop.exe` | Mouse controls, visible unit counts and HTML generation |
+| Console | [gpu-inspector.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/download/v0.1/gpu-inspector.exe) | PowerShell commands, JSON, optional current-user install |
+| Desktop | [GPU-Inspector-Desktop.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/download/v0.1/GPU-Inspector-Desktop.exe) | Mouse controls, visible unit counts and HTML generation |
 
 No additional ZIP is required. The executables bundle Python and are unsigned. The CLI excludes Tkinter. Runtime license notices accompany the release; build and source-license files are also available in this repository. Do not disable operating-system security checks to run a download.
 
