@@ -4,7 +4,7 @@
 
 ![GPU Inspector](assets/project-banner.svg)
 
-[![MIT](assets/badge-license.svg)](LICENSE) ![v0.1](assets/badge-version.svg) ![CLI and Desktop](assets/badge-editions.svg) ![Offline](assets/badge-offline.svg)
+[![MIT](assets/badge-license.svg)](LICENSE) ![v0.1.1](assets/badge-version.svg) ![CLI and Desktop](assets/badge-editions.svg) ![Offline](assets/badge-offline.svg)
 
 **Understand your GPU before making assumptions about its potential.**
 
@@ -35,18 +35,18 @@ Download/open the self-contained [NVIDIA HTML demo](docs/demo-nvidia.html) or [A
 
 This is a normal source repository. Use **Code → Clone** to clone it, browse individual files, fork it and submit pull requests. Source is not published as a custom ZIP bundle.
 
-Clone the [GitHub repository](https://github.com/lollociko/gpu-inspector-tpc-future-unlock) or download a standalone Windows x64 executable from the [v0.1 release](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/tag/v0.1).
+Clone the [GitHub repository](https://github.com/lollociko/gpu-inspector-tpc-future-unlock) or download a standalone Windows x64 executable from the [latest release](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/latest).
 
 | Edition | Direct application file | Use |
 |---|---|---|
-| Console | [gpu-inspector.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/download/v0.1/gpu-inspector.exe) | PowerShell commands, JSON, optional current-user install |
-| Desktop | [GPU-Inspector-Desktop.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/download/v0.1/GPU-Inspector-Desktop.exe) | Mouse controls, visible unit counts and HTML generation |
+| Console | [gpu-inspector.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/latest/download/gpu-inspector.exe) | PowerShell commands, JSON, optional current-user install |
+| Desktop | [GPU-Inspector-Desktop.exe](https://github.com/lollociko/gpu-inspector-tpc-future-unlock/releases/latest/download/GPU-Inspector-Desktop.exe) | Mouse controls, visible unit counts and HTML generation |
 
-No additional ZIP is required. The executables bundle Python and are unsigned. The CLI excludes Tkinter. Runtime license notices accompany the release; build and source-license files are also available in this repository. Do not disable operating-system security checks to run a download.
+The executables bundle Python and are unsigned. Windows may show a SmartScreen warning for Internet downloads. The release includes SHA-256 checksums and runtime license notices. The CLI excludes Tkinter. For the Windows warning, see [Microsoft's SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
 
 ## **Quick start: PowerShell**
 
-Run the portable CLI from its downloaded folder:
+Double-click the v0.1.1 CLI executable to see a summary that stays open until you press Enter. To use commands and report options, open PowerShell in the folder containing the executable:
 
 ```powershell
 .\gpu-inspector.exe -help

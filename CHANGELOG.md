@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.1
+
+- Write UTF-8 console output on Windows, including when a legacy code page is active and output is redirected. Traditional Chinese language lists and summaries now complete successfully.
+- Keep the summary visible when the Windows console executable is opened on its own without arguments. Commands invoked from an existing shell or redirected into a pipeline return normally.
+
 ## v0.1 — first public-release candidate
 
 - GPU Inspector — TPC Future Unlock branding and credits to lollociko.

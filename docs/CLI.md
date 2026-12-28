@@ -4,6 +4,8 @@ Created by [lollociko](https://github.com/lollociko). English is the default.
 
 Run the portable `gpu-inspector.exe` from its folder, prefixing commands with `.\`. After optional `--install`, use `gpu-inspector` from a new PowerShell window. From a Git checkout, replace the executable with `python gpu_cli.py`.
 
+Double-clicking the v0.1.1 console executable shows the summary and waits for Enter before closing its own window. Use an existing PowerShell window for command options. Console output is UTF-8, including redirected output.
+
 ## All public options
 
 | Command | Behavior |

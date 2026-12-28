@@ -20,7 +20,7 @@ import sys
 import threading
 import webbrowser
 
-VERSION = "0.1"
+VERSION = "0.1.1"
 TAGLINE = "TPC Future Unlock"
 AUTHOR = "lollociko"
 AUTHOR_URL = "https://github.com/lollociko"

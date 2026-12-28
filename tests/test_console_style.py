@@ -1,6 +1,10 @@
 import contextlib
 import io
 import json
+import os
+from pathlib import Path
+import subprocess
+import sys
 import unittest
 
 import gpu_cli
@@ -38,6 +42,21 @@ class ConsoleStyleTests(unittest.TestCase):
         self.assertEqual(result.exception.code,0)
         for option in ("--summary","--test","--report","--install","--json","--color"):
             self.assertIn(option,output.getvalue())
+
+    @unittest.skipUnless(sys.platform == "win32", "Windows legacy-codepage regression")
+    def test_cli_writes_localized_utf8_through_a_legacy_windows_pipe(self):
+        source = Path(gpu_cli.__file__)
+        env = dict(os.environ, PYTHONIOENCODING="cp1252:strict", PYTHONUTF8="0")
+        for arguments, expected in (
+            (["--languages"], "繁體中文"),
+            (["--demo", "--summary", "--lang", "zh-Hant"], "已啟用 CUDA 核心"),
+        ):
+            with self.subTest(arguments=arguments):
+                result = subprocess.run(
+                    [sys.executable, str(source), *arguments], capture_output=True,
+                    env=env, timeout=15, check=True,
+                )
+                self.assertIn(expected, result.stdout.decode("utf-8"))
 
 
 if __name__=="__main__":

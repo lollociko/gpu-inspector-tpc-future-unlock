@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from gpu_inspector import main as engine_main
 from console_style import render_summary, terminal_color
@@ -121,5 +122,48 @@ Full engine argument reference:
         return engine_main(arguments, allow_gui=False, summary_renderer=renderer)
 
 
+def owns_windows_console():
+    if sys.platform != "win32" or not all(
+        stream is not None and stream.isatty() for stream in (sys.stdin, sys.stdout)
+    ):
+        return False
+
+    import ctypes
+    from ctypes import wintypes
+
+    attached = (wintypes.DWORD * 3)()
+    get_processes = ctypes.windll.kernel32.GetConsoleProcessList
+    get_processes.argtypes = [ctypes.POINTER(wintypes.DWORD), wintypes.DWORD]
+    get_processes.restype = wintypes.DWORD
+    count = get_processes(attached, len(attached))
+    if not 0 < count <= 2:
+        return False
+
+    # A frozen one-file build can share its new console with its bootloader.
+    # An existing PowerShell/cmd session is never the application's bootloader.
+    processes = set(attached[:count])
+    return processes == {os.getpid()} or (
+        getattr(sys, "frozen", False)
+        and processes == {os.getpid(), os.getppid()}
+    )
+
+
+def run():
+    if sys.platform == "win32":
+        for stream in (sys.stdout, sys.stderr):
+            if stream is not None:
+                stream.reconfigure(encoding="utf-8", errors="backslashreplace")
+
+    keep_open = len(sys.argv) == 1 and owns_windows_console()
+    try:
+        return main()
+    finally:
+        if keep_open:
+            try:
+                input("\nPress Enter to close GPU Inspector...")
+            except (EOFError, KeyboardInterrupt):
+                pass
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(run())
