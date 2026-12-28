@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="300" viewBox="0 0 1440 300" role="img" aria-label="GPU Inspector — TPC Future Unlock v0.1 by lollociko">
+<defs><linearGradient id="bg"><stop stop-color="#0a1627"/><stop offset="1" stop-color="#171126"/></linearGradient><linearGradient id="neon"><stop stop-color="#35dcff"/><stop offset="1" stop-color="#bf9cff"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#80cfff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1440" height="300" rx="14" fill="url(#bg)"/><rect width="1440" height="300" rx="14" fill="url(#grid)"/>
+<path d="M0 4H1440" stroke="url(#neon)" stroke-width="6"/><path d="M1200 40h160v40M80 240H36v-45" stroke="#35dcff" stroke-width="2" fill="none"/>
+<text x="70" y="104" fill="#eef8ff" font-family="Segoe UI,Arial,sans-serif" font-size="61" font-weight="800">GPU <tspan fill="#35dcff">INSPECTOR</tspan></text>
+<text x="74" y="150" fill="#c3a6ff" font-family="Consolas,monospace" font-size="25" letter-spacing="6">TPC FUTURE UNLOCK</text>
+<text x="74" y="203" fill="#adc3d9" font-family="Segoe UI,Arial,sans-serif" font-size="20">Offline diagnostics • CLI + Desktop • An open-source study project</text>
+<text x="74" y="247" fill="#6ff1bc" font-family="Consolas,monospace" font-size="17">v0.1</text><text x="160" y="247" fill="#a7bfd5" font-family="Consolas,monospace" font-size="17">by lollociko</text>
+<g transform="translate(1190,94)" stroke="#7aa6cb" fill="#142a40"><rect x="0" y="0" width="150" height="115" rx="8"/><rect x="23" y="22" width="104" height="70" fill="#0a1828" stroke="#35dcff"/><path d="M-15 20H0m-15 25H0m-15 25H0m150-50h15m-15 25h15m-15 25h15M25-15V0m30-15V0m30-15V0m30-15V0M25 115v15m30-15v15m30-15v15m30-15v15" fill="none" stroke-width="4"/><text x="42" y="65" fill="#bca0ff" stroke="none" font-family="Consolas,monospace" font-size="22">TPC</text></g></svg>
