@@ -142,6 +142,10 @@ Use `-Edition CLI` or `-Edition Desktop` to build one application. Outputs are `
 
 Useful contributions include discrete Radeon validation, additional exact NVIDIA/AMD profiles, reproducible bugs, careful CU/WGP interpretation, accessibility, translations and packaging. State whether evidence comes from real hardware, documentation or simulated fixtures. Share minimal sanitized data; never upload full machine dumps or credentials. New profiles and support claims must be reviewed before being advertised.
 
+## **Credits**
+
+GPU Inspector, including its PowerShell CLI, desktop app, and HTML reports, was developed by [lollociko](https://github.com/lollociko) with assistance from OpenAI Codex. Codex also helped with testing and documentation.
+
 ## **License and sources**
 
 Original source: [MIT](LICENSE), copyright lollociko. Bundled runtimes retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md) and [license files](third_party_licenses). The icon is an original AI-generated project asset; previews are authored from simulated program output. No code was imported from another unlocker project.
